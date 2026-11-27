@@ -1,0 +1,7 @@
+fbneo
+mame2003_plus
+fceumm
+nestopia
+mupen64plus_next_gles3
+flycast
+mednafen_psx_hw

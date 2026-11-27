@@ -1,0 +1,17 @@
+# Carpetas de juegos en la memoria USB "RETRO GAMES" del Cube de la sala.
+# El instalador NO incluye ROMs ni BIOS (son de la USB). Si conectas esa misma
+# memoria (o una con las mismas carpetas) en el TV nuevo, Daijishō y RetroArch
+# las encuentran solas.
+
+NES        -> núcleo FCEUmm (alternativa: Nestopia)
+N64        -> núcleo Mupen64Plus-Next GLES3
+MAME       -> núcleo MAME 2003-Plus
+FBNEO      -> núcleo FinalBurn Neo
+DREAMCAST  -> núcleo Flycast
+PS1        -> núcleo Beetle PSX HW
+_BIOS/PS1/LISTOS-PARA-EL-EMULADOR -> BIOS de PS1 (scph5500/5501/5502.bin)
+                                         El instalador las copia a
+                                         /sdcard/RetroArch/system/ si la USB
+                                         está conectada en el TV destino.
+PSP        -> PPSSPP (en la sala no hay carpeta PSP en la USB actual;
+              se usa /sdcard/PSP/GAME si agregas juegos)

@@ -1,0 +1,6 @@
+.DS_Store
+*.apk
+work-*/
+logs/
+respaldos/
+.luk-games/
