@@ -237,6 +237,7 @@ else {
     elseif ($line -like 'DOCK_ADD*') { Bien 'Daijishō agregado al inicio de Luk Home' }
     elseif ($line -like 'DOCK_OK*') { Bien 'Daijishō ya estaba en el inicio de Luk Home' }
     elseif ($line -eq 'TILE_OK') { Bien 'Ícono Retro games en el dock de Luk Home' }
+    elseif ($line -like 'HIDDEN_OK*') { Bien 'RetroArch y PPSSPP escondidos de Luk Home (siguen instalados: Daijishō los usa para jugar)' }
     elseif ($line -like 'GAMES_FAIL*') { Aviso $line }
   }
   if ($out -match 'GAMES_OK') { Bien 'Configuración aplicada' } elseif ($out -match 'GAMES_FAIL') { Aviso "La configuración no terminó bien. Revisa $Log" }
@@ -248,7 +249,7 @@ Say ''
 Say 'Listo. En el TV quedaron las mismas apps de videojuegos que en el Cube de la sala:'
 Say "  • RetroArch $RaVer ($Bits bits) con 7 núcleos, mandos (8BitDo Pro 2 reservado) y ajustes de la sala"
 Say "  • PPSSPP $PpVer (ajustes y controles de la sala)"
-Say "  • Daijishō $DjVer (ícono Retro games; si hay Luk Home, va al dock)"
+Say "  • Daijishō $DjVer (ícono Retro games; si hay Luk Home, va al dock y es la única entrada de juegos: RetroArch y PPSSPP quedan escondidos de Luk Home)"
 Say ''
 Say 'Lo que NO se copia (va en la memoria USB «RETRO GAMES»):'
 Say '  ROMs (NES, N64, MAME, FBNEO, DREAMCAST, PS1) ni BIOS de PS1/Neo Geo.'

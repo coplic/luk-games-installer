@@ -39,6 +39,7 @@ $IP='192.168.0.x'; [Net.ServicePointManager]::SecurityProtocol='Tls12'; irm http
 Simulación: añade `$DRYRUN=1;` antes de `irm`.
 
 Si Luk Home ya está en ese TV, Daijishō se agrega solo al inicio (dock) con el ícono **Retro games**, sin quitar las demás apps.
+Daijishō es la **única entrada de juegos**: RetroArch y PPSSPP quedan instalados (Daijishō los usa para lanzar los juegos) pero se quitan del dock y se **esconden de Luk Home** (`files/hidden.txt`), como en el Cube de la sala. Si Luk Home no está en el TV, no se esconde nada.
 
 ---
 

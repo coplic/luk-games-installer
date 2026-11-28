@@ -293,6 +293,7 @@ main() {
         DOCK_ADD*) bien "Daijishō agregado al inicio de Luk Home" ;;
         DOCK_OK*) bien "Daijishō ya estaba en el inicio de Luk Home" ;;
         TILE_OK) bien "Ícono Retro games en el dock de Luk Home" ;;
+        HIDDEN_OK*) bien "RetroArch y PPSSPP escondidos de Luk Home (siguen instalados: Daijishō los usa para jugar)" ;;
         GAMES_FAIL*) aviso "$line" ;;
       esac
     done
@@ -308,7 +309,7 @@ main() {
   say "${B}Listo.${R} En el TV quedaron las mismas apps de videojuegos que en el Cube de la sala:"
   say "  • RetroArch $RA_VER ($BITS bits) con 7 núcleos, mandos (8BitDo Pro 2 reservado) y ajustes de la sala"
   say "  • PPSSPP $PP_VER (ajustes y controles de la sala)"
-  say "  • Daijishō $DJ_VER (ícono Retro games; si hay Luk Home, va al dock)"
+  say "  • Daijishō $DJ_VER (ícono Retro games; si hay Luk Home, va al dock y es la única entrada de juegos: RetroArch y PPSSPP quedan escondidos de Luk Home)"
   say ""
   say "Lo que NO se copia (va en la memoria USB «RETRO GAMES»):"
   say "  ROMs (NES, N64, MAME, FBNEO, DREAMCAST, PS1) ni BIOS de PS1/Neo Geo."
