@@ -1,5 +1,5 @@
 # sha256 de los archivos del instalador (no incluye APKs ni núcleos, que se bajan oficiales y se verifican aparte)
-f3765bf8367f6f74768bf5c13fb89ac47f50f6d644c337bc0900cdee1e30a772  README.md
+78d864a5529e07df4f3cfc04caa5184c63109e6eb9fb82514cd0dfe43900daa4  README.md
 bdce7be898e45206429d463739035939f0d221aa7aebe5b31967dd772f80c79d  bundle/VERSION
 02e4062f518739d889a893608c8d5a452a75b36636f4cd2e53505c8ef7941b35  bundle/daijishou/RUTAS.txt
 730f14e188875c0fbe942f32b91cb5faccf94376f05735c20e2dc601a6411339  bundle/daijishou/platforms/ArcadeFinalBurnNeo.json
